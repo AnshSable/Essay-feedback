@@ -1,4 +1,3 @@
 env/
 .streamlit/
-/essay feedback/app.py
-/essay feedback/app2.py
+extras/
